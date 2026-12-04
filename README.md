@@ -1,8 +1,8 @@
 # Token Launch Radar
 
-![make.fun](https://make.fun/badge/token-radar-01.svg)
-![rank](https://make.fun/badge/token-radar-01/kissdee196/token-radar/rank.svg)
-![reward](https://make.fun/badge/token-radar-01/kissdee196/token-radar/reward.svg)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/kissdee196/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/kissdee196/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Find the 40 token-less DeFi protocols most likely to launch a valuable token next — ranked by implied post-launch value, with a concrete farming plan for each one.
 
@@ -54,3 +54,7 @@ Open `dashboard/index.html` — leaderboard, protocol detail view, and filters. 
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards
