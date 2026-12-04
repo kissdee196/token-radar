@@ -1,5 +1,9 @@
 # Token Launch Radar
 
+![make.fun](https://make.fun/badge/token-radar-01.svg)
+![rank](https://make.fun/badge/token-radar-01/kissdee196/token-radar/rank.svg)
+![reward](https://make.fun/badge/token-radar-01/kissdee196/token-radar/reward.svg)
+
 Find the 40 token-less DeFi protocols most likely to launch a valuable token next — ranked by implied post-launch value, with a concrete farming plan for each one.
 
 Built for the [make.fun bounty "Build the best token launch radar"](https://make.fun/bounty/token-radar-01) ($1,325).
